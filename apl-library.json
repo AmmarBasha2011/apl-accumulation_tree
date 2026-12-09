@@ -1,20 +1,20 @@
 {
-  "name": "accumulation_tree",
-  "package": "accumulation_tree",
-  "version": "1.0.0",
-  "title": "مكتبة accumulation_tree — مكتبة accumulation_tree للغة APL للغة APL",
-  "description": "مكتبة accumulation_tree للغة APL. كلمات عربية للغة APL تلف حزمة accumulation_tree.",
-  "entry": "accumulation_tree_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "accumulation_tree"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "accumulation_tree"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-accumulation_tree"
+ "name": "accumulation_tree",
+ "package": "accumulation_tree",
+ "version": "1.0.0",
+ "title": "مكتبة accumulation_tree للغة APL",
+ "description": "مكتبة accumulation_tree للغة APL. كلمات عربية للغة APL تلف حزمة accumulation_tree.",
+ "entry": "accumulation_tree_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "accumulation_tree"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "accumulation_tree"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-accumulation_tree"
 }
