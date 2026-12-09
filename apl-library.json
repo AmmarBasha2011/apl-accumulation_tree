@@ -3,7 +3,7 @@
  "package": "accumulation_tree",
  "version": "1.0.0",
  "title": "مكتبة accumulation_tree للغة APL",
- "description": "مكتبة accumulation_tree للغة APL. كلمات عربية للغة APL تلف حزمة accumulation_tree.",
+ "description": "شجرة حمراء-سوداء بأسماء عربية: إضافة القيم والاستعلام عن مجموعها في نطاق مفاتيح بسرعة.",
  "entry": "accumulation_tree_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
